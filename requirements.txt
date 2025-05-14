@@ -1,0 +1,9 @@
+git+https://github.com/youesky/pyrogram
+tgcrypto
+pymongo[srv]==4.3.3
+marshmallow==3.19.0
+motor==3.1.1
+aiohttp==3.8.3
+umongo==3.1.0
+requests
+bs4
